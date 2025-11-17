@@ -1,0 +1,17 @@
+# Do not upload dataset
+*.bz2
+*.zip
+*.rar
+train.ft.txt
+test.ft.txt
+
+# Do not upload models
+*.joblib
+models/
+
+# Do not upload environment files
+venv/
+.venv/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
